@@ -1,5 +1,8 @@
 # SqlDbAid Changelog
 
+## [v2.8.2.0]
+- Check for Updates: no longer send Windows credentials when downloading the update package.
+
 ## [v2.8.1.0]
 - SQL syntax highlighting: fix nested block comments (`/* ... /* ... */ ... */`) losing their colour after the inner comment.
 - Refresh the application icon with rounded corners.

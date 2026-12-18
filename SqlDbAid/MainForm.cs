@@ -2737,7 +2737,6 @@ namespace SqlDbAid
                             UseWaitCursor = true;
 
                             WebClient client = new WebClient();
-                            client.UseDefaultCredentials = true;
 
                             client.DownloadFile(downloadUrl, sfd.FileName);
 
